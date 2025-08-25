@@ -1,0 +1,19 @@
+{
+	"sans": [
+		"n8n.mvp.dev"
+	],
+	"issuer_data": {
+		"url": "https://acme-v02.api.letsencrypt.org/acme/cert/068a20ee22790fa78430316b3d7e2e6c4af1",
+		"ca": "https://acme-v02.api.letsencrypt.org/directory",
+		"account": "https://acme-v02.api.letsencrypt.org/acme/acct/2309198317",
+		"renewal_info": {
+			"suggestedWindow": {
+				"start": "2025-09-23T04:58:02Z",
+				"end": "2025-09-25T00:08:51Z"
+			},
+			"_uniqueIdentifier": "nytfzzwhT50Et-0rLMTGcIvS1w0.Boog7iJ5D6eEMDFrPX4ubErx",
+			"_retryAfter": "2025-08-25T04:28:00.280342025Z",
+			"_selectedTime": "2025-09-23T06:58:14Z"
+		}
+	}
+}
